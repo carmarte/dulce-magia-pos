@@ -1,2 +1,2 @@
 # dulce-magia-pos
-Sistema de Punto de Ventas (Point of Sells) para la empresa dulce-magia hecho en Python.
+Sistema de Punto de Ventas (Point of Sells) para la empresa Dulce Magia hecho en Python.
